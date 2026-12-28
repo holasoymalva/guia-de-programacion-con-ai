@@ -53,7 +53,7 @@ Encuentra código fuente de Python funcional, documentado y listo para ser proba
 3. **[03-chatbot-memoria](proyectos/03-chatbot-memoria/)**: Chatbot interactivo de terminal con persistencia de historial de chat en JSON.
 4. **[04-api-fastapi](proyectos/04-api-fastapi/)**: API REST construida con FastAPI que expone servicios de auditoría y generación de código.
 5. **[05-sistema-rag](proyectos/05-sistema-rag/)**: Pipeline RAG local usando ChromaDB para indexar archivos `.txt` y responder preguntas grounded.
-
+6. **[06-mcp-skills](proyectos/06-mcp-skill/)**: Servidor MCP para consultar skills personalizadas desde tu LLM o agente de IA.
 ---
 
 ## ⚡ Recursos Adicionales de Utilidad
